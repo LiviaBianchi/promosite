@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://promoebeauty.com.br/sitemap.xml
