@@ -58,9 +58,11 @@ function setupCookies() {
     });
   }
 
-  document.querySelector("[data-group-link]")?.addEventListener("click", () => {
-    if (preference === "yes") window.fbq?.("track", "Lead");
-  });
+  for (const link of document.querySelectorAll("[data-group-link]")) {
+    link.addEventListener("click", () => {
+      if (preference === "yes") window.fbq?.("track", "Lead");
+    });
+  }
 }
 
 function setPanelOpen(open) {

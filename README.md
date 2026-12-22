@@ -1,6 +1,8 @@
 # Promo & Beauty
 
-Site institucional estático, em português, com o convite do grupo de WhatsApp, dados da empresa, contato, política de privacidade e termos. Não requer instalação de dependências nem etapa de build.
+Site estático, em português, com o convite do grupo de WhatsApp, vitrine de achados (Amazon, Mercado Livre e Shopee), dados da empresa, contato, política de privacidade e termos. Não requer instalação de dependências nem etapa de build.
+
+A vitrine "Achados de hoje" lê `ofertas.json`, com produtos e links de afiliado gerados a partir do AfiliXy (fluxo `promoebeauty-geral` e API de afiliados da Shopee). Para atualizar a vitrine, substitua o arquivo.
 
 ## Publicação
 
