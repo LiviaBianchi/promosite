@@ -129,6 +129,7 @@ h2 { color: var(--green); font: italic 700 clamp(1.7rem, 4.6vw, 2.15rem)/1.05 va
 .find .off { position: absolute; z-index: 1; top: 9px; left: 9px; background: var(--pink); color: #fff; font-weight: 800; font-size: 12px; border-radius: 8px; padding: 4px 7px; box-shadow: 0 2px 0 #7f0f47; }
 .find .shop { position: absolute; right: 8px; bottom: 8px; width: 30px; height: 30px; padding: 3px; border-radius: 9px; background: #fff; border: 1px solid var(--rule); display: grid; place-items: center; box-shadow: 0 2px 8px rgb(0 0 0 / 14%); }
 .find .shop img { width: 100%; height: 100%; object-fit: contain; }
+.find .shop--txt { width: auto; height: 24px; padding: 0 8px; font-size: 11px; font-weight: 800; line-height: 24px; color: var(--ink); }
 .find .body { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 10px 11px 12px; }
 .find .t { color: var(--ink); font-size: 13px; font-weight: 700; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
 .find .p { display: flex; flex-direction: column; gap: 1px; margin-top: auto; color: var(--muted); font-size: 12px; }
@@ -167,9 +168,10 @@ h2 { color: var(--green); font: italic 700 clamp(1.7rem, 4.6vw, 2.15rem)/1.05 va
 /* Rodapé */
 .site-footer { margin-top: clamp(2.6rem, 7vw, 4rem); padding: clamp(2rem, 5vw, 2.8rem) 0 2.2rem; background: var(--green-deep); color: var(--cream); }
 .footer-top { text-align: center; }
-.foot-stores { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; }
-.store-pill { display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px 7px 8px; border-radius: 12px; background: #fff; color: var(--green-deep); font-size: 12.5px; font-weight: 800; box-shadow: 0 4px 12px rgb(0 0 0 / 18%); }
-.store-pill img { width: 24px; height: 24px; border-radius: 50%; object-fit: contain; }
+.foot-stores { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+.amz-badge { width: 100px; height: auto; flex: none; }
+.store-tile { width: 64px; height: 48px; flex: none; padding: 6px; border-radius: 12px; background: #fff; display: grid; place-items: center; box-shadow: 0 4px 12px rgb(0 0 0 / 30%); }
+.store-tile img { max-width: 46px; max-height: 30px; width: auto; height: auto; object-fit: contain; }
 .stores-cap { margin-top: 10px; color: #cbbfa5; font-size: 12.5px; }
 .disclosure { max-width: 46rem; margin: 16px auto 0; color: #e4d8bd; font-size: 12.5px; line-height: 1.65; }
 .footer-links { margin-top: 10px; color: #cbbfa5; font-size: 12.5px; }
@@ -247,7 +249,6 @@ address { max-width: 21rem; color: #e4d8bd; font-style: normal; }
   .find .t { font-size: 12.5px; }
   .find .p b { font-size: 17px; }
   .btn-zap b { font-size: 25px; }
-  .store-pill { font-size: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

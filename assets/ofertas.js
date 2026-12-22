@@ -1,6 +1,6 @@
 (() => {
   const STORES = {
-    amazon: { name: 'Amazon', logo: '/assets/amazon-logo.webp', cta: 'Ver na Amazon' },
+    amazon: { name: 'Amazon', cta: 'Ver na Amazon' },
     mercadolivre: { name: 'Mercado Livre', logo: '/assets/mercadolivre-logo.webp', cta: 'Ver no Mercado Livre' },
     shopee: { name: 'Shopee', logo: '/assets/shopee-logo.webp', cta: 'Ver na Shopee' },
   };
@@ -47,8 +47,11 @@
         const oldPrice = item.priceFrom > item.priceTo ? `<s>${brl(item.priceFrom)}</s>` : '';
         const save = item.priceFrom > item.priceTo ? `<span class="save">Economize ${brl(item.priceFrom - item.priceTo)}</span>` : '';
         const when = item.store === 'amazon' && item.at ? `<em class="when">Preço em ${stamp(item.at)}</em>` : '';
+        const shop = store.logo
+          ? `<span class="shop"><img src="${store.logo}" alt="${store.name}" loading="lazy"></span>`
+          : `<span class="shop shop--txt">${store.name}</span>`;
         return `<a class="find" data-cta="oferta_${item.store}" href="${esc(item.url)}" target="_blank" rel="noopener sponsored nofollow">
-          <span class="pic"><img src="${esc(item.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">${off > 0 ? `<span class="off">-${off}%</span>` : ''}<span class="shop"><img src="${store.logo}" alt="${store.name}" loading="lazy"></span></span>
+          <span class="pic"><img src="${esc(item.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">${off > 0 ? `<span class="off">-${off}%</span>` : ''}${shop}</span>
           <span class="body"><span class="t">${esc(item.title)}</span><span class="p">${oldPrice}<b>${brl(item.priceTo)}</b>${when}</span>${save}<span class="cta">${store.cta} →</span></span>
         </a>`;
       }).join('');
